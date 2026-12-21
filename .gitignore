@@ -1,0 +1,6 @@
+images/
+data/
+.venv/
+.tools/
+.ipynb_checkpoints/
+__pycache__/
