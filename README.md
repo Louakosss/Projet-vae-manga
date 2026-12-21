@@ -53,7 +53,7 @@ ressemblance pixel par pixel et ne suffit pas à établir l’originalité des s
 
 ## Compte rendu et contributions
 
-Le [compte rendu PDF](./Compte_rendu_VAE_Manga_avec_code.pdf) présente les
+Le compte rendu PDF présente les
 captures du code, les courbes, les grilles de portraits et la comparaison
 avec les plus proches voisins.
 
@@ -68,5 +68,3 @@ En complément du projet VAE, j’ai exploré la création d’une courte scène
 
 Le compte rendu présente les résultats, les difficultés rencontrées et les limites matérielles qui m’ont conduit à arrêter avant de finaliser la vidéo manga en local.
 
-- [Lire le compte rendu du bonus vidéo](bonus-video/Rapport_bonus_video_manga.pdf)
-- [Consulter les fichiers et les étapes de reproduction](bonus-video/)
