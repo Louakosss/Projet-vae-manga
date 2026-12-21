@@ -60,3 +60,13 @@ avec les plus proches voisins.
 L’architecture s’inspire du TP ESEO `IAGE_TP1`.
 L’IA a été utilisée comme support et aide à la structuration.
 Toutes les idées du projet sont les miennes.
+
+
+## Bonus vidéo manga
+
+En complément du projet VAE, j’ai exploré la création d’une courte scène anime à partir d’un portrait. J’ai animé un visage avec LivePortrait, testé deux méthodes de stylisation en local et réalisé un premier essai vidéo avec Wan 2.2 sur Hugging Face.
+
+Le compte rendu présente les résultats, les difficultés rencontrées et les limites matérielles qui m’ont conduit à arrêter avant de finaliser la vidéo manga en local.
+
+- [Lire le compte rendu du bonus vidéo](bonus-video/Rapport_bonus_video_manga.pdf)
+- [Consulter les fichiers et les étapes de reproduction](bonus-video/)
